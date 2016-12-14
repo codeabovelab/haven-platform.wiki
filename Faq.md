@@ -1,11 +1,9 @@
-### Why we do not implement $feature_name ?
+### Why did you not implement $feature_name ?
 
-Because we does not need it.
+Because we didn't need it. But we are open for new features and PR.
 
-### Why you use node agent, and write it on terrible python?
+### Why do you use node agent, and why did you write it on python?
 
-1. Because we need it.
+1. Because we need it: it sends information about nodes to master, and master can add nodes to clusters
 
-2. If you think that we not need it, then see item 1.
-
-We use python because it out of box on most linux machines. Support of legacy, marginally linux distributives - is not our goal.
+We used python because most of Linux distrs provide it.
