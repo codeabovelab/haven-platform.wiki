@@ -1,1 +1,3 @@
-Welcome to the haven-platform wiki!
+[Project doc](https://github.com/codeabovelab/haven-platform/tree/master/doc)
+
+[[FAQ|Faq]]
