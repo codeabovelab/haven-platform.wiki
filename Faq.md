@@ -4,6 +4,6 @@ Because we didn't need it. But we are open for new feature requests and PR.
 
 ### Why do you use node agent, and why did you write it on python?
 
-1. Because we need it: it sends information about nodes to master, and master can add nodes to clusters
+Because we need it: it sends information about nodes to master, and master can add nodes to clusters
 
 We used python because most of Linux distrs provide it.
