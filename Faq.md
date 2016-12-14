@@ -1,6 +1,6 @@
 ### Why did you not implement $feature_name ?
 
-Because we didn't need it. But we are open for new features and PR.
+Because we didn't need it. But we are open for new feature requests and PR.
 
 ### Why do you use node agent, and why did you write it on python?
 
