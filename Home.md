@@ -1,4 +1,5 @@
 [Project Documentation](/codeabovelab/haven-platform/tree/master/doc)
+* [Installation](/codeabovelab/haven-platform/tree/master/doc/installation.md)
 * [How to build from sources](/codeabovelab/haven-platform/tree/master/doc/build.md)
 * [Node agent explained](/codeabovelab/haven-platform/tree/master/doc/agent.md)
 * [Cluman (Haven backend)](/codeabovelab/haven-platform/tree/master/doc/cluman.md)
