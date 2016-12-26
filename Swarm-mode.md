@@ -12,8 +12,8 @@ https://github.com/codeabovelab/haven-platform/labels/swarm-mode
 * extends DockerService for new api methods
 * make new cluster kind and do some refactoring. This feature allow to connect for different nodes for orchestration, but current RealCluster does not support this
 * support for 
-** scaling
-** rolling update
+ * scaling
+ * rolling update
 
 
 ## docker
