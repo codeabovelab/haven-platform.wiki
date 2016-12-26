@@ -10,7 +10,7 @@ https://github.com/codeabovelab/haven-platform/labels/swarm-mode
 
 * implement docker DTOs (possibly already finished)
 * extends DockerService for new api methods
-* make new cluster kind and do some refactoring. This feature allow to connect for different nodes for orchestration, but current RealCluster does not support this
+* make new cluster kind and do some refactoring. Swarm-mode define allow to orchestrate only through master-node, but also allow to change it nodes by election. Current RealCluster does not support this.
 * support for 
  * scaling
  * rolling update
