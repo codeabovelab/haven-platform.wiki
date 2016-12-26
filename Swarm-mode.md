@@ -29,6 +29,12 @@ https://github.com/codeabovelab/haven-platform/labels/swarm-mode
 * Node id will be generated at join, and rejoined node has new ID - so cluster allow address node by name (_need check behavior of adding two nodes with same host name to cluster_). Also cluster allow to join multiple nodes with same name.
 * Sequential join-leave from save node cause many records in `docker node ls`:
 ```
-
+# docker node ls
+ID                           HOSTNAME  STATUS  AVAILABILITY  MANAGER STATUS
+158ap65jnx5ywrlyalwd84ibj    rad-nb2    Down    Active        
+5cm235g57ulwxnb2g5vy206i8    rad-nb2    Ready   Active        
+7tyuwcf70cbv4cfq21e2vcbln *  rad-nb    Ready   Active        Leader
+cxff8xwza51a3zo2wvizweezu    rad-nb2    Ready   Active        
+f3ol45mrt4p5ggfem35c6d8bs    rad-nb2    Ready   Active
 ```
 It require manual removing of nodes.
