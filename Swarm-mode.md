@@ -6,7 +6,13 @@ Swarm mode is supported by docker engine at 1.12 version. Now support of it in o
 
 https://github.com/codeabovelab/haven-platform/labels/swarm-mode
 
-## docker oddities
+## docker
+
+[Docker Api](https://docs.docker.com/engine/reference/api/docker_remote_api_v1.24/#/swarm)
+
+[Swarm doc](https://docs.docker.com/engine/swarm/)
+
+### oddities
 
 * Engine allow to create cluster with one node, allow add second node, but broken when we remove newly added node (_need investigation and workaround_)
 * Cluster has ID, and does not allow add any custom labels - we can not store additional info
