@@ -6,6 +6,16 @@ Swarm mode is supported by docker engine at 1.12 version. Now support of it in o
 
 https://github.com/codeabovelab/haven-platform/labels/swarm-mode
 
+## Roadmap
+
+* implement docker DTOs (possibly already finished)
+* extends DockerService for new api methods
+* make new cluster kind and do some refactoring. This feature allow to connect for different nodes for orchestration, but current RealCluster does not support this
+* support for 
+** scaling
+** rolling update
+
+
 ## docker
 
 [Docker Api](https://docs.docker.com/engine/reference/api/docker_remote_api_v1.24/#/swarm)
