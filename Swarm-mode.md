@@ -1,5 +1,7 @@
 # Some notes while swarm-mode is implementing
 
+Swarm mode is supported by docker engine at 1.12 version. Now support of it in our system is under development.
+
 ## issues
 
 https://github.com/codeabovelab/haven-platform/labels/swarm-mode
