@@ -26,7 +26,7 @@ https://github.com/codeabovelab/haven-platform/labels/swarm-mode
 
 * Engine allow to create cluster with one node, allow add second node, but broken when we remove newly added node (_need investigation and workaround_)
 * Cluster has ID, and does not allow add any custom labels - we can not store additional info
-* Node id will be generated at join, and rejoined node has new ID - so cluster allow address node by name (_need check behavior of adding two nodes with same host name to cluster_). Also cluster allow to join multiple nodes with same name.
+* Node id will be generated at join, and rejoined node has new ID - so cluster allow address node by name (_need check behavior of adding two nodes with same host name to cluster_). Also cluster allow to join multiple nodes with same name. 
 * Sequential join-leave from same node cause many records in `docker node ls`:
 ```
 # docker node ls
@@ -37,4 +37,4 @@ ID                           HOSTNAME  STATUS  AVAILABILITY  MANAGER STATUS
 cxff8xwza51a3zo2wvizweezu    rad-nb2    Ready   Active        
 f3ol45mrt4p5ggfem35c6d8bs    rad-nb2    Ready   Active
 ```
-It require manual removing of nodes.
+It require manual removing of nodes. It bug: https://github.com/docker/docker/issues/24088
