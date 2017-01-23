@@ -5,6 +5,7 @@
 
 |                       | haven |          rancher         |
 |-----------------------|-------|--------------------------|
+|swarm support          | standalone, docker in swarm mode | docker in swarm mode (experimantal) |
 | applications          |   +   |  + names as 'stack' |
 |update containers      |   +   |  only application  |
 |view all nodes         |   +   |           -              |
