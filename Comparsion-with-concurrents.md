@@ -15,11 +15,12 @@
 |use preexists swarm cluster  |   +   |   -  |
 |find images from container create dialog  |   +   |   -  |
 |prevent self container deletion           |   +   |   -  |
-|leave undeleted infrastructure containers |   +   |   -  |
+
 
 
 
 * rancher does not support existing swarm clusters https://github.com/rancher/rancher/issues/4680
 * rancher drop support of standalone swarm
 * rancher doesn't support external configuration
+* at add node rancher stop agent and create new on, old agent leave undeleted
 * support of swarm-mode is experimental
