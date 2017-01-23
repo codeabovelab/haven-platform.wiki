@@ -15,6 +15,7 @@
 |use preexists swarm cluster  |   +   |   -  |
 |find images from container create dialog  |   +   |   -  |
 |prevent self container deletion           |   +   |   -  |
+|leave undeleted infrastructure containers |   +   |   -  |
 
 
 
