@@ -10,8 +10,9 @@
 |update containers      |   +   |  only application  |
 |view all nodes         |   +   |           -              |
 |view all containers    |   +   |           -              |
-|move node between clusters |   +   |           -              |
-|count of containers    |   2   |   1 + ~4 on each node    |
+|move node between clusters   |   +   |           -              |
+|count of containers          |   2   |   1 + ~4 on each node    |
+|use preexists swarm cluster  |   +   |   -  |
 
 
 
