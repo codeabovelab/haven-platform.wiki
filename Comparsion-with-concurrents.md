@@ -14,6 +14,7 @@
 |count of containers          |   2   |   1 + ~4 on each node    |
 |use preexists swarm cluster  |   +   |   -  |
 |find images from container create dialog  |   +   |   -  |
+|prevent self container deletion           |   +   |   -  |
 
 
 
