@@ -15,9 +15,9 @@
 |use preexists swarm cluster  |   +   |   -  |
 |find images from container create dialog  |   +   |   -  |
 |prevent self container deletion           |   +   |   -  |
-|remote tty trough UI                      |   -   |   +  |
-|network management     | partially   |   +  |
-|volume management      |   -   |   +  |
+|remote tty trough UI                      |   - [#23](https://github.com/codeabovelab/haven-platform/issues/23)   |   +  |
+|network management     | partially, [#6](https://github.com/codeabovelab/haven-platform/issues/6)   |   +  |
+|volume management      |   - [#22](https://github.com/codeabovelab/haven-platform/issues/22)   |   +  |
 
 
 
