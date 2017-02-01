@@ -15,7 +15,9 @@
 |use preexists swarm cluster  |   +   |   -  |
 |find images from container create dialog  |   +   |   -  |
 |prevent self container deletion           |   +   |   -  |
-
+|remote tty trough UI                      |   -   |   +  |
+|network management     | partially   |   +  |
+|volume management      |   -   |   +  |
 
 
 
