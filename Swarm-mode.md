@@ -38,7 +38,7 @@ ID                           HOSTNAME  STATUS  AVAILABILITY  MANAGER STATUS
 cxff8xwza51a3zo2wvizweezu    rad-nb2    Ready   Active        
 f3ol45mrt4p5ggfem35c6d8bs    rad-nb2    Ready   Active
 ```
-It require manual removing of nodes. It bug: https://github.com/docker/docker/issues/24088
+It require manual removing of nodes. Related bug: https://github.com/docker/docker/issues/24088
 * sometimes ports may be hidden: https://github.com/docker/docker/issues/30232
 * no events https://github.com/docker/docker/issues/23827
 
